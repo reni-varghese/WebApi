@@ -1,0 +1,31 @@
+﻿@model List<EmployeeService.Models.Dtos.EmployeeDto>
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Employee Details</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Employee Id</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Age</th>
+            <th>Salary</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.Name</td>
+                <td>@emp.Gender</td>
+                <td>@emp.Age</td>
+                <td>@emp.Salary</td>
+            </tr>
+        }
+    </tbody>
+</table>
+

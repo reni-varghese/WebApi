@@ -1,53 +1,77 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Demos\\Dotnet\\EmployeeService\\",
+  "WorkspaceRootPath": "C:\\reni\\dotnet\\EmployeeService\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\swaggerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice\\handlers\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\handlers\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\models\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\models\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\services\\employeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\services\\employeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.web\\services\\iemployeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08FC29C5-633A-4BE8-9462-B36E5EAFA0C4}|EmployeeService.Web\\EmployeeService.Web.csproj|solutionrelative:employeeservice.web\\services\\iemployeeapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC51312E-9C59-42AC-87CE-6787A7084C11}|EmployeeService.Shared\\EmployeeService.Shared.csproj|c:\\reni\\dotnet\\employeeservice\\employeeservice.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC51312E-9C59-42AC-87CE-6787A7084C11}|EmployeeService.Shared\\EmployeeService.Shared.csproj|solutionrelative:employeeservice.shared\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\app_start\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\app_start\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\app_start\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|c:\\demos\\dotnet\\employeeservice\\employeeservice\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|C:\\reni\\dotnet\\EmployeeService\\employeeservice\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C25A504-19B5-4EE5-B63D-E234CFFF3A74}|EmployeeService\\EmployeeService.csproj|solutionrelative:employeeservice\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -67,49 +91,127 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "SwaggerConfig.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\SwaggerConfig.cs",
-              "RelativeDocumentMoniker": "EmployeeService\\App_Start\\SwaggerConfig.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\SwaggerConfig.cs",
-              "RelativeToolTip": "EmployeeService\\App_Start\\SwaggerConfig.cs",
-              "ViewState": "AgIAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Handlers\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Handlers\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Handlers\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "EmployeeService\\Handlers\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T09:25:45.086Z",
+              "WhenOpened": "2026-06-08T07:03:22.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Global.asax.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Global.asax.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Global.asax.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:54:42.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeService.Web\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T06:45:54.377Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:42:07.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnityConfig.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "RelativeToolTip": "EmployeeService.Web\\App_Start\\UnityConfig.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:05:44.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeApiService.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Services\\EmployeeApiService.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Services\\EmployeeApiService.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Services\\EmployeeApiService.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Services\\EmployeeApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:05:11.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "WebApiConfig.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\WebApiConfig.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\WebApiConfig.cs",
               "RelativeDocumentMoniker": "EmployeeService\\App_Start\\WebApiConfig.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\WebApiConfig.cs",
               "RelativeToolTip": "EmployeeService\\App_Start\\WebApiConfig.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBsAAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-04T08:54:26.251Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "EmployeesController.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Controllers\\EmployeesController.cs",
-              "RelativeDocumentMoniker": "EmployeeService\\Controllers\\EmployeesController.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Controllers\\EmployeesController.cs",
-              "RelativeToolTip": "EmployeeService\\Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAIwD0AAAATAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "IEmployeeApiService.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Services\\IEmployeeApiService.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Web\\Services\\IEmployeeApiService.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Web\\Services\\IEmployeeApiService.cs",
+              "RelativeToolTip": "EmployeeService.Web\\Services\\IEmployeeApiService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T08:45:18.535Z",
+              "WhenOpened": "2026-06-08T05:57:06.513Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "RelativeToolTip": "EmployeeService.Shared\\Dtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T05:54:12.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "EmployeeService.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Services\\EmployeeService.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Services\\EmployeeService.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Services\\EmployeeService.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Services\\EmployeeService.cs",
               "RelativeToolTip": "EmployeeService\\Services\\EmployeeService.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAowDUAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -118,24 +220,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "EmployeeDto.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Models\\Dtos\\EmployeeDto.cs",
-              "RelativeDocumentMoniker": "EmployeeService\\Models\\Dtos\\EmployeeDto.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Models\\Dtos\\EmployeeDto.cs",
-              "RelativeToolTip": "EmployeeService\\Models\\Dtos\\EmployeeDto.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-04T07:12:53.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 12,
               "Title": "EmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Repositories\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Repositories\\EmployeeRepository.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Repositories\\EmployeeRepository.cs",
               "RelativeToolTip": "EmployeeService\\Repositories\\EmployeeRepository.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAAwBEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -144,11 +233,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Models\\Employee.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Models\\Employee.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Models\\Employee.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Models\\Employee.cs",
               "RelativeToolTip": "EmployeeService\\Models\\Employee.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAkwAkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -157,37 +246,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "IEmployeeRepository.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Repositories\\IEmployeeRepository.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Repositories\\IEmployeeRepository.cs",
               "RelativeToolTip": "EmployeeService\\Repositories\\IEmployeeRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-04T07:01:38.62Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "IEmployeeService.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Services\\IEmployeeService.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Services\\IEmployeeService.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Services\\IEmployeeService.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Services\\IEmployeeService.cs",
               "RelativeToolTip": "EmployeeService\\Services\\IEmployeeService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-04T07:13:37.742Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeService\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeService\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwD0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:45:18.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\MappingProfile.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\MappingProfile.cs",
               "RelativeDocumentMoniker": "EmployeeService\\App_Start\\MappingProfile.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\MappingProfile.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\MappingProfile.cs",
               "RelativeToolTip": "EmployeeService\\App_Start\\MappingProfile.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAwwA8AAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -196,11 +298,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "UnityConfig.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\UnityConfig.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\UnityConfig.cs",
               "RelativeDocumentMoniker": "EmployeeService\\App_Start\\UnityConfig.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\App_Start\\UnityConfig.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\App_Start\\UnityConfig.cs",
               "RelativeToolTip": "EmployeeService\\App_Start\\UnityConfig.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -209,11 +311,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "EmpDbContext.cs",
-              "DocumentMoniker": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Data\\EmpDbContext.cs",
+              "DocumentMoniker": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Data\\EmpDbContext.cs",
               "RelativeDocumentMoniker": "EmployeeService\\Data\\EmpDbContext.cs",
-              "ToolTip": "C:\\Demos\\Dotnet\\EmployeeService\\EmployeeService\\Data\\EmpDbContext.cs",
+              "ToolTip": "C:\\reni\\dotnet\\EmployeeService\\EmployeeService\\Data\\EmpDbContext.cs",
               "RelativeToolTip": "EmployeeService\\Data\\EmpDbContext.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

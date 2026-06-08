@@ -1,9 +1,12 @@
-﻿using Newtonsoft.Json;
+﻿using EmployeeService.Handlers;
+using Newtonsoft.Json;
 using Newtonsoft.Json.Serialization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web.Http;
+using System.Web.Http.Cors;
+using System.Web.Http.ExceptionHandling;
 using System.Web.Profile;
 
 namespace EmployeeService
@@ -16,6 +19,14 @@ namespace EmployeeService
 
             // Web API routes
             config.MapHttpAttributeRoutes();
+
+            var cors = new EnableCorsAttribute(
+                origins: "*",
+                methods: "*",
+                headers: "*"
+                );
+            config.Services.Replace(typeof(IExceptionHandler), new GlobalExceptionHandler());
+            config.EnableCors(cors);
             var settings = config.Formatters.JsonFormatter.SerializerSettings;
             settings.ContractResolver=new CamelCasePropertyNamesContractResolver();
             settings.Formatting=Formatting.Indented;

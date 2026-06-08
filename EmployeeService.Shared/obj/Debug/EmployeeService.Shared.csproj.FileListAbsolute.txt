@@ -1,0 +1,6 @@
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.csproj.AssemblyReference.cache
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.csproj.CoreCompileInputs.cache
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\bin\Debug\EmployeeService.Shared.dll
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\bin\Debug\EmployeeService.Shared.pdb
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.dll
+C:\reni\dotnet\EmployeeService\EmployeeService.Shared\obj\Debug\EmployeeService.Shared.pdb
